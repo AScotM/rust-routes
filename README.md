@@ -1,7 +1,6 @@
 # rust-routes
 
-Native Linux network observability, inspired by Python Routes 4.0.0. GPL-3.0-only. Read-only procfs collection; no unsafe Rust.
-
+Native Linux network observability.
 ## Build
 
 Rust 1.85 or newer (2024 edition), Cargo, and access to crates.io are required for the initial build.
